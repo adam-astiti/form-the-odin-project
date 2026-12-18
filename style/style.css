@@ -13,6 +13,11 @@
   font-weight: bold;
   font-style: normal;
 }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 body {
   display: flex;
@@ -83,12 +88,19 @@ form {
   background-color: ghostwhite;
 }
 #upperTextContainer {
+  display: flex;
+  flex-direction: column;
   color: black;
   font-size: 1.5rem;
   font-weight: bold;
   margin: 5px;
   padding-left: 5%;
   padding-right: 5%;
+  flex-basis: 30%;
+  justify-content: center;
+}
+#upperTextContainer p {
+  text-align: left;
 }
 #upperTextContainer p:first-child {
   margin-bottom: 0;
@@ -109,6 +121,7 @@ form {
   background-color: white;
   padding: 5%;
   gap: 15px;
+  flex-basis: 40%;
 }
 #middleFormContainer > legend:first-child {
   font-size: 2rem;
@@ -174,20 +187,51 @@ button:active {
   font-weight: bold;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
   body {
     flex-direction: column;
+    border: solid 2px black;
   }
   #imageAndLogoContainer > div > p {
     font-size: 3rem;
   }
   #imageAndLogoContainer > div {
     flex-direction: row;
+    height: 100%;
   }
   #imageAndLogoContainer {
-    height: 15%;
+    max-height: 150px;
+  }
+  img {
+    height: 50%;
   }
   #formContainer {
+    justify-content: space-between;
+    flex-basis: 90%;
+  }
+  #upperTextContainer {
+    max-height: 150px;
+  }
+  #upperTextContainer p {
+    font-size: 1rem;
+  }
+  form {
+    flex-basis: 80%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  #middleFormContainer {
+    flex-basis: 80%;
+    width: 100%;
     justify-content: space-evenly;
+  }
+  .formRow {
+    justify-content: center;
+  }
+  .inputUnit {
+    flex-basis: 45%;
+  }
+  legend {
+    align-self: center;
   }
 }
