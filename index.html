@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <section id="imageAndLogoContainer">
+      <div id="logoContainer">
+        <img src="./style/odin-lined.png" alt="odin-project-logo-white" />
+        <p>Odin Project</p>
+      </div>
+    </section>
+    <section id="formContainer">
+      <div id="upperTextContainer">
+        <p>
+          This is not a real online service! You know you need something like
+          this in your life to help you realize your deepest dreams.
+        </p>
+        <p>Sign up <span>now</span> to get started!</p>
+        <p>You know you want to.</p>
+      </div>
+      <form>
+        <div id="middleFormContainer">
+          <legend>Let's do this</legend>
+          <div class="formRow">
+            <div class="inputUnit">
+              <label for="fisrtName">First Name</label>
+              <input
+                type="text"
+                name="firstName"
+                id="fisrtName"
+                required
+                minlength="3"
+                placeholder="ladesh"
+              />
+            </div>
+            <div class="inputUnit">
+              <label for="lastName">Last Name</label>
+              <input
+                type="text"
+                name="lastName"
+                id="lastName"
+                required
+                minlength="3"
+                placeholder="anton"
+              />
+            </div>
+          </div>
+          <div class="formRow">
+            <div class="inputUnit">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                required
+                placeholder="ladeshgamink@gmail.com"
+              />
+            </div>
+            <div class="inputUnit">
+              <label for="tel">Phone Number</label>
+              <input
+                type="tel"
+                name="tel"
+                id="tel"
+                placeholder="+6281182840507"
+                required
+              />
+            </div>
+          </div>
+          <div class="formRow">
+            <div class="inputUnit">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                minlength="8"
+                maxlength="12"
+                required
+              />
+            </div>
+            <div class="inputUnit">
+              <label for="confirmPassword">Confirm Password</label>
+              <input
+                type="password"
+                name="confirmPassword"
+                id="confirmPassword"
+                minlength="8"
+                maxlength="12"
+                required
+              />
+            </div>
+          </div>
+        </div>
+        <div id="buttonContainer">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+        <p id="signUpLink">
+          Already have account?
+          <a href="https://www.google.com" target="_blank">Sign in</a> here
+        </p>
+      </form>
+    </section>
+  </body>
+</html>
